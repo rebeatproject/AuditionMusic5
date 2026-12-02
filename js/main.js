@@ -1294,13 +1294,24 @@ async function devClearLog(req, env, filename) {
 }
 
 // ---------- admin: upload an SLK into KV ----------
+async function assetEtag(env, url, name) {
+  if (!env.BINDING_ASSETS) return "";
+  try {
+    const r = await env.BINDING_ASSETS.fetch(new URL("/script/" + name, url));
+    return r.ok ? (r.headers.get("etag") || "") : "";
+  } catch (e) {
+    return "";
+  }
+}
 async function handleAdminSlk(req, env, url) {
   const name = (url.searchParams.get("name") || "").toLowerCase();
   if (!/^[a-z0-9_]+\.slk$/.test(name)) return json({ ok: false, error: "bad name" }, 400);
   if (!env.MT_KV) return json({ ok: false, error: "no MT_KV binding" }, 500);
   const buf = await req.arrayBuffer();
   if (buf.byteLength === 0 || buf.byteLength > 20 * 1024 * 1024) return json({ ok: false, error: "bad size" }, 400);
-  await env.MT_KV.put(SLK_PREFIX + name, buf);
+  // simpan ETag file statis saat ini: upload manual cuma menang selama file itu belum ke-deploy ulang
+  const base = await assetEtag(env, url, name);
+  await env.MT_KV.put(SLK_PREFIX + name, buf, { metadata: { base } });
   return json({ ok: true, name, size: buf.byteLength });
 }
 
@@ -1824,11 +1835,20 @@ export default {
       return json({ ok: false, error: "unknown" }, 404);
     }
 
-    // ---- uploaded SLK from KV overrides the static file ----
+    // ---- uploaded SLK from KV: menang sampai file statisnya berubah (habis deploy) ----
     const mslk = url.pathname.match(/^\/script\/([a-z0-9_]+\.slk)$/i);
     if (mslk && env.MT_KV) {
-      const v = await env.MT_KV.get(SLK_PREFIX + mslk[1].toLowerCase(), "arrayBuffer");
-      if (v) return new Response(v, { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
+      const key = SLK_PREFIX + mslk[1].toLowerCase();
+      const kv = await env.MT_KV.getWithMetadata(key, "arrayBuffer");
+      if (kv && kv.value) {
+        const base = kv.metadata && kv.metadata.base ? kv.metadata.base : "";
+        const now = base ? await assetEtag(env, url, mslk[1].toLowerCase()) : "";
+        if (base && now && now !== base) {
+          await env.MT_KV.delete(key).catch(() => {});
+        } else {
+          return new Response(kv.value, { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
+        }
+      }
     }
 
     // ---- admin key grant ----

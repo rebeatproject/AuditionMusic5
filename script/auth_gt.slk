@@ -66,7 +66,7 @@ P;E?? ??;M220;L10
 P;EMalgun Gothic;M200;L9
 P;E?? ??;M160
 F;P0;DG0G8;M330
-B;Y611;X11;D0 0 610 10
+B;Y628;X11;D0 0 627 10
 O;L;F;D;V0;K47;T0;G100 0.001
 C;Y1;X1;K"SINGER"
 C;X2;K"MUSIC NAME"
@@ -6576,7 +6576,7 @@ C;X4;K13
 C;X5;K2
 C;X6;K85
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K1
 C;X11;K87
@@ -6587,7 +6587,7 @@ C;X4;K13
 C;X5;K2
 C;X6;K85
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K2
 C;X11;K87
@@ -6598,7 +6598,7 @@ C;X4;K13
 C;X5;K2
 C;X6;K85
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K3
 C;X11;K87
@@ -6609,7 +6609,7 @@ C;X4;K8
 C;X5;K-1
 C;X6;K103
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K1
 C;X11;K107
@@ -6620,7 +6620,7 @@ C;X4;K8
 C;X5;K-1
 C;X6;K103
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K2
 C;X11;K107
@@ -6631,7 +6631,7 @@ C;X4;K8
 C;X5;K-1
 C;X6;K103
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K3
 C;X11;K107
@@ -6642,7 +6642,7 @@ C;X4;K8
 C;X5;K-1
 C;X6;K103
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K4
 C;X11;K107
@@ -6653,7 +6653,7 @@ C;X4;K6
 C;X5;K2
 C;X6;K83
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K1
 C;X11;K81
@@ -6664,7 +6664,7 @@ C;X4;K6
 C;X5;K2
 C;X6;K83
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K2
 C;X11;K81
@@ -6675,7 +6675,7 @@ C;X4;K6
 C;X5;K2
 C;X6;K83
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K3
 C;X11;K81
@@ -6686,7 +6686,7 @@ C;X4;K4
 C;X5;K0
 C;X6;K118
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K1
 C;X11;K94
@@ -6697,7 +6697,7 @@ C;X4;K4
 C;X5;K0
 C;X6;K118
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K2
 C;X11;K94
@@ -6708,7 +6708,7 @@ C;X4;K4
 C;X5;K0
 C;X6;K118
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K3
 C;X11;K94
@@ -6719,7 +6719,7 @@ C;X4;K10
 C;X5;K1
 C;X6;K178
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K1
 C;X11;K166
@@ -6730,7 +6730,7 @@ C;X4;K10
 C;X5;K1
 C;X6;K178
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K2
 C;X11;K166
@@ -6741,7 +6741,7 @@ C;X4;K10
 C;X5;K1
 C;X6;K178
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K3
 C;X11;K166
@@ -6752,7 +6752,7 @@ C;X4;K10
 C;X5;K1
 C;X6;K178
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K4
 C;X11;K166
@@ -6763,7 +6763,7 @@ C;X4;K11
 C;X5;K3
 C;X6;K87
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K1
 C;X11;K87
@@ -6774,7 +6774,7 @@ C;X4;K11
 C;X5;K3
 C;X6;K87
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K2
 C;X11;K87
@@ -6785,8 +6785,195 @@ C;X4;K11
 C;X5;K3
 C;X6;K87
 C;X7;K0
-C;X8;K1
+C;X8;K0
 C;X9;K1
 C;X10;K3
 C;X11;K87
+C;Y612;X1;K"International Song"
+C;X2;K"Letterbomb (Lv.4 Crazy)"
+C;X3;K"tg0159.tbm"
+C;X4;K27
+C;X5;K3
+C;X6;K180
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K4
+C;X11;K183
+C;Y613;X1;K"Japanese Song"
+C;X2;K"Rising Hope (Lv.4 Crazy)"
+C;X3;K"tg0160.tbm"
+C;X4;K15
+C;X5;K0
+C;X6;K190
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K4
+C;X11;K201
+C;Y614;X1;K"Chinese Song"
+C;X2;K"Ye Qu (Nocturne) (Lv.1 Easy)"
+C;X3;K"tg0161.tbm"
+C;X4;K4
+C;X5;K0
+C;X6;K87
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K1
+C;X11;K82
+C;Y615;X1;K"Chinese Song"
+C;X2;K"Ye Qu (Nocturne) (Lv.2 Normal)"
+C;X3;K"tg0161.tbm"
+C;X4;K4
+C;X5;K0
+C;X6;K87
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K2
+C;X11;K82
+C;Y616;X1;K"Chinese Song"
+C;X2;K"Ye Qu (Nocturne) (Lv.3 Hard)"
+C;X3;K"tg0161.tbm"
+C;X4;K4
+C;X5;K0
+C;X6;K87
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K3
+C;X11;K82
+C;Y617;X1;K"International Song"
+C;X2;K"2112 (Lv.1 Easy)"
+C;X3;K"tg0162.tbm"
+C;X4;K5
+C;X5;K0
+C;X6;K119
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K1
+C;X11;K181
+C;Y618;X1;K"International Song"
+C;X2;K"2112 (Lv.2 Normal)"
+C;X3;K"tg0162.tbm"
+C;X4;K5
+C;X5;K0
+C;X6;K119
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K2
+C;X11;K181
+C;Y619;X1;K"International Song"
+C;X2;K"2112 (Lv.3 Hard)"
+C;X3;K"tg0162.tbm"
+C;X4;K5
+C;X5;K0
+C;X6;K119
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K3
+C;X11;K181
+C;Y620;X1;K"International Song"
+C;X2;K"2112 (Lv.4 Crazy)"
+C;X3;K"tg0162.tbm"
+C;X4;K5
+C;X5;K0
+C;X6;K119
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K4
+C;X11;K181
+C;Y621;X1;K"International Song"
+C;X2;K"The Chipmunk Song (Christmas Don't Be Late) (Rock Mix) (Lv.1 Easy)"
+C;X3;K"tg0163.tbm"
+C;X4;K21
+C;X5;K0
+C;X6;K154
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K1
+C;X11;K95
+C;Y622;X1;K"International Song"
+C;X2;K"The Chipmunk Song (Christmas Don't Be Late) (Rock Mix) (Lv.2 Normal)"
+C;X3;K"tg0163.tbm"
+C;X4;K21
+C;X5;K0
+C;X6;K154
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K2
+C;X11;K95
+C;Y623;X1;K"International Song"
+C;X2;K"The Chipmunk Song (Christmas Don't Be Late) (Rock Mix) (Lv.3 Hard)"
+C;X3;K"tg0163.tbm"
+C;X4;K21
+C;X5;K0
+C;X6;K154
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K3
+C;X11;K95
+C;Y624;X1;K"International Song"
+C;X2;K"The Chipmunk Song (Christmas Don't Be Late) (Rock Mix) (Lv.4 Crazy)"
+C;X3;K"tg0163.tbm"
+C;X4;K21
+C;X5;K0
+C;X6;K154
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K4
+C;X11;K95
+C;Y625;X1;K"Korean Song"
+C;X2;K"Lonely (Lv.1 Easy)"
+C;X3;K"tg0164.tbm"
+C;X4;K5
+C;X5;K0
+C;X6;K100
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K1
+C;X11;K99
+C;Y626;X1;K"Korean Song"
+C;X2;K"Lonely (Lv.2 Normal)"
+C;X3;K"tg0164.tbm"
+C;X4;K5
+C;X5;K0
+C;X6;K100
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K2
+C;X11;K99
+C;Y627;X1;K"Korean Song"
+C;X2;K"Lonely (Lv.3 Hard)"
+C;X3;K"tg0164.tbm"
+C;X4;K5
+C;X5;K0
+C;X6;K100
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K3
+C;X11;K99
+C;Y628;X1;K"Korean Song"
+C;X2;K"Lonely (Lv.4 Crazy)"
+C;X3;K"tg0164.tbm"
+C;X4;K5
+C;X5;K0
+C;X6;K100
+C;X7;K0
+C;X8;K1
+C;X9;K1
+C;X10;K4
+C;X11;K99
 E

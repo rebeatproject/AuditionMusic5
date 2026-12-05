@@ -5,6 +5,7 @@ aucn_c1161.tbm
 aucn_c1203.tbm
 aucn_c1270.tbm
 aucn_c1271.tbm
+aucn_c1309.tbm
 aucn_c1336.tbm
 aucn_c1427.tbm
 aucn_c1432.tbm

@@ -10,6 +10,7 @@ aucn_c1336.tbm
 aucn_c1427.tbm
 aucn_c1432.tbm
 aucn_c2299.tbm
+aucn_c3343.tbm
 aucn_c3831.tbm
 aucn_c4226.tbm
 aucn_c6798.tbm

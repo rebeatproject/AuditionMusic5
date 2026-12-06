@@ -8,6 +8,7 @@ auayo_i1635.tbm
 auayo_i1676.tbm
 auayo_i1746.tbm
 auayo_i1766.tbm
+auayo_i2035.tbm
 auayo_i2430.tbm
 auayo_i2573.tbm
 auayo_i3256.tbm

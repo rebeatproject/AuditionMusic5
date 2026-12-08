@@ -2,6 +2,7 @@ auayo_i0066.tbm
 auayo_i3206.tbm
 auayo_k0522.tbm
 auayo_k0578.tbm
+auayo_k0837.tbm
 auayo_k0958.tbm
 auayo_k0960.tbm
 auayo_k2225.tbm

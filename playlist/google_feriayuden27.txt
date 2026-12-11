@@ -1,6 +1,7 @@
 auayo_b0098.tbm
 auayo_b0268.tbm
 auayo_b0275.tbm
+auayo_b0294.tbm
 auayo_b0300.tbm
 auayo_b0323.tbm
 auayo_b0344.tbm

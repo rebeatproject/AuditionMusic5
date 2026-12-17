@@ -9,6 +9,7 @@ auayo_i3195.tbm
 auayo_i3211.tbm
 auayo_i3322.tbm
 auayo_k3641.tbm
+auayo_k4127.tbm
 auayo_k5955.tbm
 auayo_k9337.tbm
 auayo_k9618.tbm

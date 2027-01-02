@@ -1,4 +1,5 @@
 auayo_b0008.tbm
+auayo_b0255.tbm
 auayo_i1334.tbm
 auayo_i3193.tbm
 auayo_k3440.tbm

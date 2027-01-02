@@ -2,3 +2,4 @@ auayo_i1334.tbm
 auayo_i3193.tbm
 auayo_k3440.tbm
 auayo_k3719.tbm
+auayo_k3789.tbm
